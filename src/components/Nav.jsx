@@ -15,7 +15,7 @@ function Nav() {
           >
             Posts
           </NavLink>
-          <a href="mailto:placeholder@example.com" className="contact-link">
+          <a href="mailto:william@diedenrichter.com" className="contact-link">
             Contact
           </a>
         </div>
