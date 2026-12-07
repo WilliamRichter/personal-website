@@ -6,7 +6,7 @@ This template provides a minimal setup to get React working in Vite with HMR and
 
 Push the site changes to GitHub and import the repository in Vercel. The Vite
 defaults use `npm run build` and publish the `dist` directory. The rewrite in
-`vercel.json` lets direct links to Thoughts posts load the React app.
+`vercel.json` lets direct links to posts load the React app.
 
 Add `william.diedenrichter.com` in the Vercel project's Domains settings and
 follow Vercel's DNS instructions for that domain. Vercel will provision HTTPS
@@ -20,6 +20,8 @@ tags, and an `index.jsx` containing the post. For a video, put the file in the
 post folder and import it in `index.jsx`. Run `npm run dev` to preview it, then
 commit and push to the Vercel production branch to publish it. The site does
 not have a browser-based post editor or video uploader.
+Unpublished posts can be kept under `src/content/archived/`; they are not
+included in the post registry.
 
 Currently, two official plugins are available:
 

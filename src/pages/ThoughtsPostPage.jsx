@@ -18,7 +18,7 @@ function ThoughtsPostPage() {
         <section className="section">
           <p>
             Couldn&rsquo;t find that post. Back to{" "}
-            <Link to="/thoughts">Thoughts</Link>.
+            <Link to="/thoughts">Posts</Link>.
           </p>
         </section>
       </div>
@@ -31,7 +31,7 @@ function ThoughtsPostPage() {
     <div className="page">
       <section className="section post-header">
         <Link to="/thoughts" className="post-back">
-          ← Thoughts
+          ← Posts
         </Link>
         <h1 className="post-title">{post.title}</h1>
         <span className="post-date">{formatDate(post.date)}</span>
