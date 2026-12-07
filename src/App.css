@@ -1,184 +1,217 @@
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
+.page {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 48px;
+
+  @media (max-width: 640px) {
+    padding: 0 20px;
+  }
+}
+
+.rule {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
+
+/* Reusable accent link treatment for Contact-style actions, wherever they appear */
+
+.contact-link {
   color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
+  text-decoration: none;
+}
 
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
+.contact-link:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* Sections */
+
+.section {
+  padding: var(--space-xl) 0;
+}
+
+.section-label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--label);
+  margin: 0 0 var(--space-md);
+}
+
+.measure {
+  max-width: var(--measure);
+}
+
+.intro-greeting {
+  font-size: 40px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-h);
+  margin: 0 0 var(--space-md);
+}
+
+@media (max-width: 640px) {
+  .intro-greeting {
+    font-size: 32px;
   }
 }
 
-.hero {
-  position: relative;
+.section-body p + p {
+  margin-top: 14px;
+}
 
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
-  }
+/* Entry (experience / education rows) */
 
-  .base {
-    width: 170px;
-    position: relative;
-    z-index: 0;
-  }
+.entry {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  column-gap: var(--space-lg);
+}
 
-  .framework,
-  .vite {
-    position: absolute;
-  }
+.entry-meta {
+  font-size: 14px;
+  color: var(--label);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
 
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
-  }
+.entry-body {
+  max-width: var(--measure);
+}
 
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
+.entry-org {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.entry-role {
+  font-size: 15px;
+  color: var(--label);
+  margin: 0 0 16px;
+}
+
+.entry-body p + p {
+  margin-top: 14px;
+}
+
+.entry-thesis {
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .entry {
+    grid-template-columns: 1fr;
+    row-gap: 6px;
   }
 }
 
-#center {
+/* Selected Thoughts */
+
+.selected-thoughts {
   display: flex;
   flex-direction: column;
-  gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
-
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
+  gap: var(--space-md);
+  max-width: var(--measure);
 }
 
-#next-steps {
-  display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
-
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
-    }
-  }
-
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
-  }
-
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
-  }
+.selected-thought {
+  display: block;
+  color: inherit;
+  text-decoration: none;
 }
 
-#docs {
-  border-right: 1px solid var(--border);
-
-  @media (max-width: 1024px) {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
+.selected-thought-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 4px;
 }
 
-#next-steps ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  gap: 8px;
-  margin: 32px 0 0;
-
-  .logo {
-    height: 18px;
-  }
-
-  a {
-    color: var(--text-h);
-    font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
-  }
-
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
-
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
+.selected-thought:hover .selected-thought-title {
+  color: var(--accent);
 }
 
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
-    height: 48px;
-  }
+.selected-thought-summary {
+  font-size: 15px;
+  color: var(--text);
+  margin: 0 0 6px;
 }
 
-.ticks {
-  position: relative;
+.selected-thought-meta {
+  font-size: 13px;
+  color: var(--label);
+}
+
+.selected-thought-placeholder {
+  cursor: default;
+}
+
+.selected-thought-placeholder .selected-thought-title,
+.selected-thought-placeholder .selected-thought-summary {
+  color: var(--label);
+  font-style: italic;
+}
+
+/* Recent Thoughts pointer on Home */
+
+.home-thoughts-all {
+  color: var(--label);
+  font-size: 14px;
+  text-decoration: none;
+  margin-top: 4px;
+}
+
+.home-thoughts-all:hover {
+  color: var(--text-h);
+}
+
+.featured-video-title {
+  display: inline-block;
+  color: var(--text-h);
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 4px;
+}
+
+.featured-video-title:hover {
+  color: var(--accent);
+}
+
+.featured-video-summary {
+  max-width: var(--measure);
+  color: var(--text);
+  margin: 0 0 var(--space-sm);
+}
+
+.featured-video {
+  display: block;
   width: 100%;
+  max-width: var(--measure);
+  border-radius: 8px;
+  background: #000;
+}
 
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: -4.5px;
-    border: 5px solid transparent;
-  }
+/* Footer */
 
-  &::before {
-    left: 0;
-    border-left-color: var(--border);
-  }
-  &::after {
-    right: 0;
-    border-right-color: var(--border);
-  }
+.footer {
+  padding: var(--space-lg) 0 var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--label);
+}
+
+.footer a {
+  color: var(--label);
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--text-h);
 }

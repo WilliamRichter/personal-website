@@ -2,6 +2,16 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+## Publishing on Vercel
+
+Push the site changes to GitHub and import the repository in Vercel. The Vite
+defaults use `npm run build` and publish the `dist` directory. The rewrite in
+`vercel.json` lets direct links to Thoughts posts load the React app.
+
+Add `william.diedenrichter.com` in the Vercel project's Domains settings and
+follow Vercel's DNS instructions for that domain. Vercel will provision HTTPS
+after the DNS records are configured and verified.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)

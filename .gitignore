@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Manim scene sources are tracked; the venv and rendered/cached output are not
+# (final videos get copied into public/videos/ once approved).
+scripts/manim/.venv
+scripts/manim/media
+scripts/manim/*.png

@@ -1,0 +1,11 @@
+.post-video {
+  display: flex;
+  justify-content: center;
+}
+
+.post-video video {
+  width: 100%;
+  max-width: var(--measure);
+  border-radius: 8px;
+  background: #000;
+}

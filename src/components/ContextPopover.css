@@ -1,0 +1,85 @@
+/* Restrained, typography-led "reveal context" popover. See ContextPopover.jsx. */
+
+.context-term-wrapper {
+  position: relative;
+}
+
+.context-term {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: var(--accent);
+  cursor: help;
+  text-decoration: none;
+}
+
+.context-term:hover,
+.context-term[aria-expanded="true"] {
+  color: color-mix(in srgb, var(--accent) 80%, black);
+}
+
+.context-term:focus-visible {
+  outline: 1px dotted var(--accent);
+  outline-offset: 2px;
+}
+
+.context-popover {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  z-index: 20;
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: max-content;
+  max-width: 260px;
+  padding: 12px 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  font-size: 14px;
+  line-height: 145%;
+  color: var(--text);
+  animation: context-popover-in 120ms ease-out;
+}
+
+.context-popover[hidden] {
+  display: none;
+}
+
+.context-popover-term {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-h);
+}
+
+.context-popover-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.context-popover-link:hover {
+  text-decoration: underline;
+}
+
+@keyframes context-popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(-2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .context-popover {
+    animation: none;
+  }
+}
