@@ -5,12 +5,12 @@ import { useDocumentTitle } from "../lib/useDocumentTitle.js";
 import "./thoughts.css";
 
 function ThoughtsIndexPage() {
-  useDocumentTitle("Thoughts — William Dieden Richter");
+  useDocumentTitle("Posts — William Dieden Richter");
 
   return (
     <div className="page">
       <section className="section">
-        <h1 className="section-label">Thoughts</h1>
+        <h1 className="section-label">Posts</h1>
         <div className="thoughts-list">
           {posts.map((post) => (
             <Link

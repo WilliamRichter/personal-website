@@ -13,7 +13,7 @@ function Nav() {
             to="/thoughts"
             className={({ isActive }) => (isActive ? "active" : "")}
           >
-            Thoughts
+            Posts
           </NavLink>
           <a href="mailto:placeholder@example.com" className="contact-link">
             Contact

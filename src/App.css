@@ -169,33 +169,6 @@
   color: var(--text-h);
 }
 
-.featured-video-title {
-  display: inline-block;
-  color: var(--text-h);
-  font-size: 17px;
-  font-weight: 600;
-  text-decoration: none;
-  margin-bottom: 4px;
-}
-
-.featured-video-title:hover {
-  color: var(--accent);
-}
-
-.featured-video-summary {
-  max-width: var(--measure);
-  color: var(--text);
-  margin: 0 0 var(--space-sm);
-}
-
-.featured-video {
-  display: block;
-  width: 100%;
-  max-width: var(--measure);
-  border-radius: 8px;
-  background: #000;
-}
-
 /* Footer */
 
 .footer {
