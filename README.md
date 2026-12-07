@@ -12,6 +12,15 @@ Add `william.diedenrichter.com` in the Vercel project's Domains settings and
 follow Vercel's DNS instructions for that domain. Vercel will provision HTTPS
 after the DNS records are configured and verified.
 
+## Writing a video post
+
+Each post lives in `src/content/thoughts/<slug>/`; its folder name becomes its
+URL. Create a `meta.js` with a title, date (`YYYY-MM-DD`), summary and optional
+tags, and an `index.jsx` containing the post. For a video, put the file in the
+post folder and import it in `index.jsx`. Run `npm run dev` to preview it, then
+commit and push to the Vercel production branch to publish it. The site does
+not have a browser-based post editor or video uploader.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
