@@ -1,0 +1,112 @@
+.rw-chart {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: var(--space-md);
+  background: #fff;
+}
+
+.rw-chart-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 var(--space-sm);
+}
+
+.rw-chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.rw-chart-gridline {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.rw-chart-axis {
+  stroke: var(--text-h);
+  stroke-width: 1;
+}
+
+.rw-chart-tick {
+  font-size: 10px;
+  fill: var(--label);
+}
+
+.rw-chart-tick-y {
+  text-anchor: end;
+}
+
+.rw-chart-tick-x {
+  text-anchor: middle;
+}
+
+.rw-chart-curve {
+  stroke: #b1502f;
+  stroke-width: 2;
+}
+
+.rw-chart-crosshair {
+  stroke: var(--border);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.rw-chart-marker {
+  fill: #b1502f;
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.rw-chart-readout {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm);
+  font-size: 13px;
+  color: var(--label);
+  margin-top: var(--space-xs);
+}
+
+.rw-chart-readout strong {
+  font-size: 18px;
+  color: var(--text-h);
+}
+
+.rw-chart-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.rw-chart-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--label);
+}
+
+.rw-chart-slider span {
+  display: flex;
+  justify-content: space-between;
+}
+
+.rw-chart-slider em {
+  font-style: normal;
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.rw-chart-slider input[type="range"] {
+  width: 100%;
+  accent-color: #b1502f;
+}
+
+@media (max-width: 640px) {
+  .rw-chart {
+    padding: var(--space-sm);
+  }
+}

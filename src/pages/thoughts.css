@@ -1,0 +1,132 @@
+/* Thoughts index */
+
+.thoughts-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.thought-card {
+  display: block;
+  padding: var(--space-md);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  max-width: var(--measure);
+}
+
+.thought-card:hover {
+  border-color: var(--accent);
+}
+
+.thought-card-date {
+  font-size: 13px;
+  color: var(--label);
+}
+
+.thought-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 6px 0 8px;
+}
+
+.thought-card-summary {
+  font-size: 15px;
+  color: var(--text);
+}
+
+.thought-card-tags {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--label);
+}
+
+.thoughts-empty {
+  color: var(--label);
+}
+
+/* Post header */
+
+.post-header {
+  padding-bottom: var(--space-md);
+}
+
+.post-back {
+  font-size: 13px;
+  color: var(--label);
+  text-decoration: none;
+}
+
+.post-back:hover {
+  color: var(--text-h);
+}
+
+.post-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: var(--space-sm) 0 6px;
+}
+
+.post-date {
+  font-size: 13px;
+  color: var(--label);
+}
+
+.post-tags {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--label);
+}
+
+/* Shared post body building blocks, used by every post component */
+
+.post {
+  padding-bottom: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.post-body p + p {
+  margin-top: 14px;
+}
+
+.post-formulas {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  max-width: var(--measure);
+  padding: var(--space-xs) 0;
+}
+
+.tex-block {
+  overflow-x: auto;
+  padding: 4px 0;
+}
+
+.tex-block .katex-display {
+  margin: 0;
+}
+
+.post-charts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 768px) {
+  .post-charts {
+    grid-template-columns: 1fr;
+  }
+}
