@@ -1,8 +1,12 @@
+import { Link } from "react-router-dom";
+import posts from "../content/registry.js";
+import { formatDate } from "../lib/date.js";
 import { useDocumentTitle } from "../lib/useDocumentTitle.js";
 import "../App.css";
 
 function AboutPage() {
   useDocumentTitle("William Dieden Richter");
+  const latestPost = posts[0];
 
   return (
     <div className="page">
@@ -28,6 +32,28 @@ function AboutPage() {
       </section>
 
       <hr className="rule" />
+
+      {latestPost && (
+        <>
+          <section className="section">
+            <h2 className="section-label">Latest Post</h2>
+            <div className="selected-thoughts">
+              <Link
+                to={`/thoughts/${latestPost.slug}`}
+                className="selected-thought"
+              >
+                <h3 className="selected-thought-title">{latestPost.title}</h3>
+                <p className="selected-thought-summary">{latestPost.summary}</p>
+                <span className="selected-thought-meta">
+                  {formatDate(latestPost.date)}
+                </span>
+              </Link>
+            </div>
+          </section>
+
+          <hr className="rule" />
+        </>
+      )}
 
       <footer className="footer">
         <p>William Dieden Richter</p>
