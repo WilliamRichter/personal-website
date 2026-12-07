@@ -23,7 +23,7 @@ function AboutPage() {
           </p>
           <p>
             If you find something interesting, please{" "}
-            <a href="mailto:placeholder@example.com" className="contact-link">
+            <a href="mailto:william@diedenrichter.com" className="contact-link">
               reach out
             </a>{" "}
             and we&rsquo;ll grab a coffee.
@@ -59,13 +59,13 @@ function AboutPage() {
         <p>William Dieden Richter</p>
         <p>Copenhagen</p>
         <p>
-          <a href="mailto:placeholder@example.com" className="contact-link">
+          <a href="mailto:william@diedenrichter.com" className="contact-link">
             Email
           </a>
         </p>
         <p>
           <a
-            href="https://linkedin.com/in/placeholder"
+            href="https://www.linkedin.com/in/william-dieden-richter-/"
             target="_blank"
             rel="noreferrer"
           >
